@@ -1,0 +1,14 @@
+{
+  "name": "discord-join-notifier",
+  "version": "1.0.0",
+  "description": "Discord bot that notifies the owner when new members join a server.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.11.0",
+    "dotenv": "^16.0.0"
+  }
+}
